@@ -47,3 +47,43 @@
 2025-11-29 12:01:41,042 - __main__ - INFO - Bot to'xtatildi
 2025-11-29 12:01:41,295 - apscheduler.scheduler - INFO - Scheduler has been shut down
 2025-11-29 12:01:41,296 - __main__ - INFO - Bot to'xtatildi (KeyboardInterrupt)
+2025-12-12 11:32:51,969 - utils.schedular - INFO - ==================================================
+2025-12-12 11:32:51,969 - utils.schedular - INFO - 📅 SCHEDULER SOZLANMOQDA...
+2025-12-12 11:32:51,969 - utils.schedular - INFO - ==================================================
+2025-12-12 11:32:51,969 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-12 11:32:51,970 - utils.schedular - INFO - ✅ Scheduler qo'shildi: 11:00 (har kuni)
+2025-12-12 11:32:51,970 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-12 11:32:51,970 - utils.schedular - INFO - ✅ Scheduler qo'shildi: 15:00 (har kuni)
+2025-12-12 11:32:51,970 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-12 11:32:51,970 - utils.schedular - INFO - ✅ Scheduler qo'shildi: 20:00 (har kuni)
+2025-12-12 11:32:51,970 - utils.schedular - INFO - ==================================================
+2025-12-12 11:32:51,970 - utils.schedular - INFO - 📊 Jami 3 ta avtomatik post sozlandi
+2025-12-12 11:32:51,970 - utils.schedular - INFO - 📦 Har bir post: 3 ta random tovar
+2025-12-12 11:32:51,970 - utils.schedular - INFO - ==================================================
+2025-12-12 11:32:51,971 - apscheduler.scheduler - INFO - Added job "Avtomatik post - 11:00" to job store "default"
+2025-12-12 11:32:51,972 - apscheduler.scheduler - INFO - Added job "Avtomatik post - 15:00" to job store "default"
+2025-12-12 11:32:51,972 - apscheduler.scheduler - INFO - Added job "Avtomatik post - 20:00" to job store "default"
+2025-12-12 11:32:51,972 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-12 11:32:51,972 - __main__ - INFO - Scheduler ishga tushdi
+2025-12-12 11:32:51,972 - __main__ - INFO - Polling boshlandi...
+2025-12-12 11:32:51,972 - __main__ - INFO - Bot ishga tushmoqda...
+2025-12-12 11:32:53,102 - __main__ - INFO - Bot muvaffaqiyatli ishga tushdi!
+2025-12-12 11:32:53,102 - aiogram.dispatcher - INFO - Start polling
+2025-12-12 11:32:53,299 - aiogram.dispatcher - INFO - Run polling for bot @xitoy_express1_bot id=8210693370 - 'ONLINE SHOP BFF'
+2025-12-12 11:32:54,154 - aiogram.event - INFO - Update id=719955839 is handled. Duration 609 ms by bot id=8210693370
+2025-12-12 11:33:06,809 - aiogram.event - INFO - Update id=719955840 is handled. Duration 906 ms by bot id=8210693370
+2025-12-12 11:33:09,211 - aiogram.event - INFO - Update id=719955841 is handled. Duration 327 ms by bot id=8210693370
+2025-12-12 11:33:14,487 - aiogram.event - INFO - Update id=719955842 is handled. Duration 250 ms by bot id=8210693370
+2025-12-12 11:33:27,096 - aiogram.event - INFO - Update id=719955843 is handled. Duration 344 ms by bot id=8210693370
+2025-12-12 11:33:28,256 - aiogram.event - INFO - Update id=719955844 is handled. Duration 187 ms by bot id=8210693370
+2025-12-12 11:33:29,436 - aiogram.event - INFO - Update id=719955845 is handled. Duration 202 ms by bot id=8210693370
+2025-12-12 11:33:30,999 - aiogram.event - INFO - Update id=719955846 is handled. Duration 765 ms by bot id=8210693370
+2025-12-12 11:33:31,963 - aiogram.event - INFO - Update id=719955847 is handled. Duration 375 ms by bot id=8210693370
+2025-12-12 11:33:34,670 - aiogram.event - INFO - Update id=719955848 is handled. Duration 375 ms by bot id=8210693370
+2025-12-12 11:33:36,268 - aiogram.event - INFO - Update id=719955849 is handled. Duration 515 ms by bot id=8210693370
+2025-12-12 11:33:38,323 - aiogram.dispatcher - INFO - Polling stopped for bot @xitoy_express1_bot id=8210693370 - 'ONLINE SHOP BFF'
+2025-12-12 11:33:38,323 - aiogram.dispatcher - INFO - Polling stopped
+2025-12-12 11:33:38,323 - __main__ - INFO - Bot to'xtatilmoqda...
+2025-12-12 11:33:38,974 - __main__ - INFO - Bot to'xtatildi
+2025-12-12 11:33:39,229 - apscheduler.scheduler - INFO - Scheduler has been shut down
+2025-12-12 11:33:39,230 - __main__ - INFO - Bot to'xtatildi (KeyboardInterrupt)

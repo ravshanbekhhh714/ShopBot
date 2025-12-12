@@ -13,7 +13,8 @@ BOT_TOKEN = os.getenv("BOT_TOKEN", "YOUR_BOT_TOKEN_HERE")
 # Admin ID'lar ro'yxati
 ADMINS = [
     7485738561,  # Birinchi admin
-    5606706053,  # Ikkinchi admin
+    5606706053,
+    7732032898,# Ikkinchi admin
 ]
 
 # Kanal va guruh ID'lari
